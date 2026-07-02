@@ -1,0 +1,9 @@
+{
+  "name": "orchestrate-demo-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tiny web app deployed by Orchestrate Studio's self-hosted CI/CD pipeline.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
